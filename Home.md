@@ -1,16 +1,11 @@
 Welcome to the Computational-Astrophysics wiki!
 Here's what we're each working on:
 
-Profiling:
-| Person | Profiled? |
-| ------ | --------- |
-| Rose   | Done 23.1 |
 
-Optimization Work:
-| Method | Person |
-| ------ | ------ |
-
-
-Other:
-| Person | Task |
-| ------ | ---- |
+|      Task / Method   | Status: Carly | Status: Chris | Status: Rose | Status: Phoebe |
+| -------------------- | ------------- | ------------- | ------------ | -------------- |
+|Example Method        | Investigating |               |     N/A      |                |
+|Profiling - Time      |               |               | Done 23.1.25 |                |
+|Profiling - CPU       |               |               | Not Started  |                |
+|Profiling - Memory    |               |               | Not Started  |                |
+|Hypotheses            |               |               | Not Started  |                |
