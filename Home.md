@@ -4,8 +4,13 @@ Here's what we're each working on:
 Profiling:
 | Person | Profiled? |
 | ------ | --------- |
-| Rose   |   Done    |
+| Rose   | Done 23.1 |
 
 Optimization Work:
 | Method | Person |
 | ------ | ------ |
+
+
+Other:
+| Person | Task |
+| ------ | ---- |
