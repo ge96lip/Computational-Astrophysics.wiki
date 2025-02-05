@@ -23,7 +23,7 @@ Most time consuming methods in sph.py:
 Carly: 
 W: Only consider distances within h 
 getDensity(): optimised method using batch KD-tree queries and vectorization has the same time as getDensity() using the optimised W method. 
-<head></head><h3 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Which approach optimizedGetDensity_fast() or getDensity() with optimizedW()</h3>
+Which approach optimizedGetDensity_fast() or getDensity() with optimizedW():
 Features | getDensity() (vectorized) | optimizedGetDensity_fast() (KD-tree)
 -- | -- | --
 Execution Time | 0.00s (instantaneous) | 0.00s (also fast, but includes looping)
