@@ -4,12 +4,16 @@ Here's what we're each working on:
 
 |      Task / Method   | Status: Carly | Status: Chris | Status: Rose | Status: Phoebe |
 | -------------------- | ------------- | ------------- | ------------ | -------------- |
-|Example Method        | Investigating |               |     N/A      |      Done      |
+|Example Method        |               |               |     N/A      |      Done      |
 |Profiling - Time      |               |               | Done 23.1.25 |      Done      |
-|Profiling - CPU       |               |               | Not Started  |      Done      |
-|Profiling - Memory    |               |               | Not Started  |      Done      |
+|Profiling - Memory    |               |               | Not Started  |       x        |
+|Module 2 - Optimising |      x        |               |              |                |
+|Module 3 - Compiling  |               |               |         x    |                |
+|Module 3 - GPU        |               |      x        |              |                |
 |Hypotheses            |               |               | Not Started  |      Done      |
+|Profiling - CPU       |               |               | Not Started  |      Done      |
 
+CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
 
 # Results
 Most time consuming methods in sph.py: 
