@@ -10,6 +10,7 @@ Here's what we're each working on:
 |Module 2 - Optimising |      x        |               |              |                |
 |Module 3 - Compiling  |               |               |         x    |                |
 |Module 3 - GPU        |               |      x        |              |                |
+|Module 3 - Cython     |               |               |              |                |
 |Hypotheses            |               |               | Not Started  |      Done      |
 |Profiling - CPU       |               |               | Not Started  |      Done      |
 
