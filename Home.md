@@ -24,18 +24,14 @@ Most time consuming methods in sph.py:
 4. gradW: Cumulative Time: 0.411 seconds in the profiling file
 5. getPairwiseSeparations: 0.520 seconds in the profiling file
 
-# Optimisations 
+# Optimisations Done: 
 Carly: 
 W: Only consider distances within h 
-getDensity(): optimised method using batch KD-tree queries and vectorization has the same time as getDensity() using the optimised W method. 
-Which approach optimizedGetDensity_fast() or getDensity() with optimizedW():
-Features | getDensity() (vectorized) | optimizedGetDensity_fast() (KD-tree)
--- | -- | --
-Execution Time | 0.00s (instantaneous) | 0.00s (also fast, but includes looping)
-Algorithm Type | Fully vectorized operations | KD-tree for neighbor lookup + loop
-Pairwise Distance Calculation | Computed once for all pairs (N × N matrix) | Computed multiple times (looping over N particles)
-Kernel Application | Kernel Application Fully vectorized(fast) | Applied in a loop (slower)
-Memory Access | Efficient memory access (batch operations) | Less efficient (element-wise updates)
-Computational Complexity | $O(N^2)$ but optimized via NumPy | $O(N \log N)$ due to KD-tree + loop overhead
+getDensity(): use the optimised W method leads to the biggest speedup 
+getPairwiseSeperations(): using in-place method with float32 casting of input data gives biggest speed up. 
+TODO: test the different getPairwiseSeperation() implementation on different architectures to see if this makes a difference. 
+
+# Optimisations TODO: 
+gradW: 
 
  
