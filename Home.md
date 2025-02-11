@@ -34,4 +34,7 @@ TODO: test the different getPairwiseSeperation() implementation on different arc
 # Optimisations TODO: 
 gradW: 
 
- 
+# GPU
+- changed numpy to cupy
+- resulting time difference: 51s instead of 53s => not much
+- todo: remove visualization overhead, increase problem size: maybe then GPU acceleration has more of an impact
