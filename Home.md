@@ -11,8 +11,11 @@ Here's what we're each working on:
 |Module 3 - Compiling  |               |               |         x    |                |
 |Module 3 - GPU        |               |      x        |              |                |
 |Module 3 - Cython     |               |               |              |                |
-|Hypotheses            |               |               | Not Started  |      Done      |
-|Profiling - CPU       |               |               | Not Started  |      Done      |
+|Module 4 - Threading  |               |               |         x    |                |
+|Module 4 - Multiprocessing|           |      x        |              |                |
+|Module 4 - Dask v Module2|            |               |              |                |
+|Hypotheses            |     On Going  |               | Not Started  |      Done      |
+|Profiling - CPU       |     Done      |               | Not Started  |      Done      |
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
 
