@@ -13,7 +13,7 @@ Here's what we're each working on:
 |Module 3 - Cython     |               |               |              |                |
 |Module 4 - Threading  |               |               |         x    |                |
 |Module 4 - Multiprocessing|           |      x        |              |                |
-|Module 4 - Dask v Module2|            |               |              |                |
+|Module 4 - Dask vs. Module 2|            |               |              |                |
 |Hypotheses            |     On Going  |               | Not Started  |      Done      |
 |Profiling - CPU       |     Done      |               | Not Started  |      Done      |
 
