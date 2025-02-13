@@ -27,6 +27,10 @@ Most time consuming methods in sph.py:
 4. gradW: Cumulative Time: 0.411 seconds in the profiling file
 5. getPairwiseSeparations: 0.520 seconds in the profiling file
 
+Most memory allocated:
+1. gradW - has multiple large memory allocations that can be optimized. Specifically with the calculations and creation of large arrays.
+2. getPairwiseSeparations - allocates a lot of memory due to transposing arrays which can be optimized. 
+
 # Optimisations Done: 
 Carly: 
 W: Only consider distances within h 
@@ -35,7 +39,7 @@ getPairwiseSeperations(): using in-place method with float32 casting of input da
 TODO: test the different getPairwiseSeperation() implementation on different architectures to see if this makes a difference. 
 
 # Optimisations TODO: 
-gradW: 
+gradW: optimize memory allocations in this function
 
 # GPU
 - changed numpy to cupy
