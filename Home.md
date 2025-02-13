@@ -6,7 +6,7 @@ Here's what we're each working on:
 | -------------------- | ------------- | ------------- | ------------ | -------------- |
 |Example Method        |               |               |     N/A      |      Done      |
 |Profiling - Time      |               |               | Done 23.1.25 |      Done      |
-|Profiling - Memory    |               |               | Not Started  |       x        |
+|Profiling - Memory    |               |               | x            |       x        |
 |Module 2 - Optimising |      x        |               |              |                |
 |Module 3 - Compiling  |               |               |         x    |                |
 |Module 3 - GPU        |               |      x        |              |                |
@@ -14,8 +14,8 @@ Here's what we're each working on:
 |Module 4 - Threading  |               |               |         x    |                |
 |Module 4 - Multiprocessing|           |      x        |              |                |
 |Module 4 - Dask vs. Module 2|            |               |              |                |
-|Hypotheses            |     On Going  |               | Not Started  |      Done      |
-|Profiling - CPU       |     Done      |               | Not Started  |      Done      |
+|Hypotheses            |     On Going  |               | x            |      Done      |
+|Profiling - CPU       |     Done      |               | x            |      Done      |
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
 
