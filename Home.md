@@ -19,26 +19,6 @@ Here's what we're each working on:
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
 
-Grade Requirements:
-|Done?|Grade|Requirement|
-|-----|-----|-----------|
-||D|Profiling Code|
-||D|Identifying bottlenecks|
-||D|Analyzing serial performance|
-||D|Report: Problem to Solve|
-||D|Report: Methods for Profiling|
-||C|Optimizing with Cython/compiled code|
-||C|Profile Cython/compile-optimized code|
-||C|Report: Implementation for Profiling|
-||C|Report: Implementation for Optimization|
-||B|Optimize with GPU|
-||B|Profile GPU-optimized code|
-||B|Report: Result|
-||A|Optimize with parallelism (multiprocessing or Dask)|
-||A|Profile serial & parallelized|
-||A|Report: Critical Discussion|
-||A|Presentation|
-
 # Results
 Most time consuming methods in sph.py: 
 1. getAcc: Cumulative Time: 1.329 seconds in the profiling file
