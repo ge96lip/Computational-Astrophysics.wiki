@@ -40,8 +40,9 @@ getPairwiseSeperations(): using in-place method with float32 casting of input da
 TODO: test the different getPairwiseSeperation() implementation on different architectures to see if this makes a difference. 
 
 # Optimisations TODO: 
-gradW: optimize memory allocations in this function
-getPairwiseSeperations(): optimize while we use memoryview() in main method
+gradW: optimize memory allocations in this function \\
+getPairwiseSeperations(): optimize while we use memoryview() in main method \\
+main method allocation, structure
 
 # GPU
 - changed numpy to cupy
