@@ -41,7 +41,9 @@ TODO: test the different getPairwiseSeperation() implementation on different arc
 
 # Optimisations TODO: 
 gradW: optimize memory allocations in this function
+
 getPairwiseSeperations(): optimize while we use memoryview() in main method 
+
 main method allocation, structure
 
 # GPU
