@@ -7,15 +7,15 @@ Here's what we're each working on:
 |Example Method        |               |               |     N/A      |      Done      |
 |Profiling - Time      |               |               | Done 23.1.25 |      Done      |
 |Profiling - Memory    |               |               | x            |       x        |
-|Module 1 - pylint    |               |               |              |       x        |
+|Module 1 - pylint     |               |               |              |       x        |
 |Module 2 - Optimising |      x        |               |              |                |
 |Module 3 - Compiling  |               |               |         x    |                |
 |Module 3 - GPU        |               |      x        |              |                |
-|Module 3 - Cython     |               |               |              |                |
+|Module 3 - Cython     |               |               |     x        |                |
 |Module 4 - Threading  |               |               |              |                |
 |Module 4 - Multiprocessing|           |               |              |                |
-|Module 4 - Dask vs. Module 2|            |               |              |                |
-|Hypotheses            |     On Going  |               | x            |      Done      |
+|Module 4 - Dask       |      x        |               |              |                |
+|Hypotheses            |     Done      |               | x            |      Done      |
 |Profiling - CPU       |     Done      |               | x            |      Done      |
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
@@ -41,6 +41,7 @@ TODO: test the different getPairwiseSeperation() implementation on different arc
 
 # Optimisations TODO: 
 gradW: optimize memory allocations in this function
+getPairwiseSeperations(): optimize while we use memoryview() in main method
 
 # GPU
 - changed numpy to cupy
