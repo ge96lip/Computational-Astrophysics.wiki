@@ -19,6 +19,7 @@ Here's what we're each working on:
 |Hypotheses            |     Done      |               | x            |      Done      |
 |Profiling - CPU       |     Done      |               | x            |      Done      |
 |Report - Writing      |               |               | x            |      Done      |
+|Slides - Building     |               |               | x            |      Done      |
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
 
