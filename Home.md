@@ -8,7 +8,7 @@ Here's what we're each working on:
 |Profiling - Time      |               |               | Done 23.1.25 |      Done      |
 |Profiling - Memory    |               |               | x            |       x        |
 |Module 1 - pylint     |               |               |              |       x        |
-|Module 2 - Optimising |      x        |               |              |                |
+|Module 2 - Optimising |test with N=1000,10000,100000        |               |              |                |
 |Module 3 - Compiling  |               |               |         x    |                |
 |Module 3 - GPU        |               |      x        |              |                |
 |Module 3 - Cython     |               |               |     x        |                |
