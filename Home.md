@@ -18,8 +18,8 @@ Here's what we're each working on:
 |Module 4 - Dask       |test with N=1000,10000,100000|               |              |                |
 |Hypotheses            |     Done      |               | x            |      Done      |
 |Profiling - CPU       |     Done      |               | x            |      Done      |
-|Report - Writing      |               |               | x            |      Done      |
-|Slides - Building     |               |               | x            |      Done      |
+|Report - Writing      |               |               |              |                |
+|Slides - Building     |       x       |               |              |                |
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
 
