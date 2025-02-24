@@ -23,13 +23,9 @@ Here's what we're each working on:
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
 
-# Results
-Most time consuming methods in sph.py: 
-1. getAcc: Cumulative Time: 1.329 seconds in the profiling file
-2. getDensity: Cumulative Time: 1.221 seconds in the profiling file
-3. W: Cumulative Time: 0.725 seconds in the profiling file
-4. gradW: Cumulative Time: 0.411 seconds in the profiling file
-5. getPairwiseSeparations: 0.520 seconds in the profiling file
+# Results written to report-latex: 
+- getPairwiseSeperation()
+- W() 
 
 Most memory allocated:
 1. gradW - has multiple large memory allocations that can be optimized. Specifically with the calculations and creation of large arrays.
