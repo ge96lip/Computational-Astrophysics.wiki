@@ -26,6 +26,9 @@ CPU: how are the cores used before and after optimisations approach (are there t
 # Results written to report-latex: 
 - getPairwiseSeperation()
 - W() 
+- gradW() 
+- memoryview()
+- all together 
 
 Most memory allocated:
 1. gradW - has multiple large memory allocations that can be optimized. Specifically with the calculations and creation of large arrays.
