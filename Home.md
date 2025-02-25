@@ -10,7 +10,7 @@ Here's what we're each working on:
 |Module 1 - pylint     |               |               |              |       x        |
 |Module 2 - Optimising (CPU) |test with N=1000,10000,100000  |               |              |                |
 |Module 2 - Optimising (Memory) |      |               |              |test with N=1000,10000,100000|
-|Module 3 - Compiling  |               |               |         x    |                |
+|Module 3 - Compiling  |               |               | Done 25.2.25 |                |
 |Module 3 - GPU        |               |test with N=1000,10000,100000|              |                |
 |Module 3 - Cython     |               |               |test with N=1000,10000,100000 & without plt|                |
 |Module 4 - Threading  |               |               |              |                |
