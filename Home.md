@@ -8,17 +8,16 @@ Here's what we're each working on:
 |Profiling - Time      |               |               | Done 23.1.25 |      Done      |
 |Profiling - Memory    |               |               | x            |       x        |
 |Module 1 - pylint     |               |               |              |       x        |
-|Module 2 - Optimising (CPU) |test with N=1000,10000,100000  |               |              |                |
-|Module 2 - Optimising (Memory) |      |               |              |test with N=1000,10000,100000|
+|Module 2 - Optimising (CPU) |test with N=400,1000|               |              |                |
+|Module 2 - Optimising (Memory) |      |               |              |test with N=400,1000|
 |Module 3 - Compiling  |               |               | Done 25.2.25 |                |
-|Module 3 - GPU        |               |test with N=1000,10000,100000|              |                |
-|Module 3 - Cython     |               |               |test with N=1000,10000,100000 & without plt|                |
-|Module 4 - Threading  |               |               |              |                |
-|Module 4 - Multiprocessing|           |               |              |                |
-|Module 4 - Dask       |test with N=1000,10000,100000|               |              |                |
+|Module 3 - GPU        |               |test with N=400,1000|              |                |
+|Module 3 - Cython     |               |               |test with N=1000,10000|                |
+|Module 4 - Threading & Multiprocessing|               |      x        |       x      |                |
+|Module 4 - Dask       |test with N=1000,10000|               |              | implementing your idea    |
 |Hypotheses            |     Done      |               | x            |      Done      |
 |Profiling - CPU       |     Done      |               | x            |      Done      |
-|Report - Writing      |               |               |              |                |
+|Report - Writing      |       x       |       x       |      x       |      x         |
 |Slides - Building     |       x       |               |              |                |
 
 CPU: how are the cores used before and after optimisations approach (are there trends across our architectures?) <- only if we have time 
