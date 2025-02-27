@@ -40,14 +40,11 @@ getDensity(): use the optimised W method leads to the biggest speedup
 getPairwiseSeperations(): using in-place method with float32 casting of input data gives biggest speed up. 
 TODO: test the different getPairwiseSeperation() implementation on different architectures to see if this makes a difference. 
 
+Chris: GPU vs CPU comparison
+
 # Optimisations TODO: 
 gradW: optimize memory allocations in this function
 
 getPairwiseSeperations(): optimize while we use memoryview() in main method 
 
 main method allocation, structure
-
-# GPU
-- changed numpy to cupy
-- resulting time difference: 51s instead of 53s => not much
-- todo: remove visualization overhead, increase problem size: maybe then GPU acceleration has more of an impact
