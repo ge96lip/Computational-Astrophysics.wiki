@@ -10,8 +10,8 @@ Grade Requirements:
 ||C|Profile Cython/compile-optimized code|
 ||C|Report: Implementation for Profiling|
 ||C|Report: Implementation for Optimization|
-||B|Optimize with GPU|
-||B|Profile GPU-optimized code|
+|Y|B|Optimize with GPU|
+|Y|B|Profile GPU-optimized code|
 ||B|Report: Result|
 ||A|Optimize with parallelism (multiprocessing or Dask)|
 ||A|Profile serial & parallelized|
