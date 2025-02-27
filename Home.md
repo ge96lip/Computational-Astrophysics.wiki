@@ -11,7 +11,7 @@ Here's what we're each working on:
 |Module 2 - Optimising (CPU) |test with N=400,1000|               |              |                |
 |Module 2 - Optimising (Memory) |      |               |              |test with N=400,1000|
 |Module 3 - Compiling  |               |               | Done 25.2.25 |                |
-|Module 3 - GPU        |               |test with N=400,1000|              |                |
+|Module 3 - GPU        |               | Done          |              |                |
 |Module 3 - Cython     |               |               | Done 26.2.25 |                |
 |Module 4 - Threading & Multiprocessing|               |      x        |       x      |                |
 |Module 4 - Dask       |test with N=1000,10000|               |              | implementing your idea    |
