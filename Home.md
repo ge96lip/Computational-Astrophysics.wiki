@@ -16,7 +16,7 @@ Here's what we're each working on:
 |Module 4 - Threading & Multiprocessing|               |      x        |       x      |                |
 |Module 4 - Dask       |test with N=1000,10000|               |              | implementing your idea    |
 |Hypotheses            |     Done      |               | x            |      Done      |
-|Profiling - CPU       |     Done      |               | x            |      Done      |
+|Profiling - CPU       |     Done      |   Done        | x            |      Done      |
 |Report - Writing      |       x       |       x       |      x       |      x         |
 |Slides - Building     |       x       |               |              |                |
 
