@@ -1,6 +1,13 @@
 Welcome to the Computational-Astrophysics wiki!
 Here's what we're each working on:
 
+TODO: 
+ --------------------
+Rose: multiprocessing 
+Chris: multiprocessing
+Phoebe: editing report
+Carly: slide building
+Merge: folders on each module + README.md 
 
 |      Task / Method   | Status: Carly | Status: Chris | Status: Rose | Status: Phoebe |
 | -------------------- | ------------- | ------------- | ------------ | -------------- |
